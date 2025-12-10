@@ -19,18 +19,6 @@ db.connect((err) => {
   console.log("MySQL Connected");
 });
 
-// Save user API
-/* app.post("/save-user", (req, res) => {
-  const { uid, name, email, photo } = req.body;
-
-  const sql = `INSERT INTO users (uid, name, email, photo)
-               VALUES (?, ?, ?, ?)`;
-
-  db.query(sql, [uid, name, email, photo, name, email, photo], (err) => {
-    if (err) return res.status(500).send(err);
-    res.send({ status: "User Saved" });
-  });
-}); */
 app.post("/save-user", (req, res) => {
   const { uid, name, email, photo } = req.body;
 
