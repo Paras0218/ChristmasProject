@@ -1,0 +1,114 @@
+.home-page-container {
+  height: 100vh;
+  position: relative;
+}
+
+.sticky-container {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.image-motion-container {
+  display: flex;
+  height: 100%;
+  width: 600%; /* 6 images * 100% width */
+}
+.switchButtonWrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.theme-icon {
+    font-size: 24px;
+    cursor: pointer;
+    color: #8f8f8f;
+    transition: 0.3s;
+}
+
+.theme-icon:hover {
+    color: #4ade80; /* lime green */
+}
+
+/* Active (selected) theme */
+.theme-icon.active {
+    color: #4ade80;
+    transform: scale(1.2);
+}
+
+
+.image-wrapper {
+  flex-shrink: 0;
+  /* width: 16.6666%; 100% / 6 images */
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* padding: 0 2rem; */
+  box-sizing: border-box;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  max-height: 10vh;
+  object-fit: contain;
+  /* border-radius: 10px; */
+}
+/* Dark mode root */
+html.dark {
+    background-color: #0f0f0f !important;
+    color: #ffffff !important;
+}
+
+/* Navbar dark */
+html.dark nav {
+    background-color: #181818 !important;
+    border-bottom: 1px solid #333;
+    color: #ffffff !important;
+}
+
+/* Links */
+html.dark a {
+    color: #e5e5e5 !important;
+}
+html.dark li {
+    color: #e5e5e5 !important;
+}
+
+html.dark a:hover {
+    color: #4ade80 !important; /* lime */
+}
+html.dark li:hover {
+    color: #4ade80 !important; /* lime */
+}
+
+/* Modal */
+html.dark .modal {
+    background-color: #222 !important;
+    color: white !important;
+}
+
+/* Image wrapper bg fix */
+html.dark .image-wrapper {
+    background-color: #111;
+}
+.switchButtonWrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-icon {
+    font-size: 26px;
+    cursor: pointer;
+    color: #8f8f8f;
+    transition: 0.25s;
+}
+
+.theme-icon.active {
+    color: #4ade80;
+    transform: scale(1.2);
+}
